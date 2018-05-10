@@ -3,6 +3,8 @@ Python 3.6.3
 * django 2.0
 * rest_framework
 
+![](https://lh3.googleusercontent.com/G-haIO5MxO2WQw7rFXRrDyeFWCqjOZJsNHGuhLuh_yw5mPIWcXlyZi-hgzZfIGvMAkhw6JK9Iw=w328-h436-no)
+
 **Credenciales:**
 * usuario: admin
 * contraseña: adminadmin
