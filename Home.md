@@ -1,0 +1,7 @@
+## Servicios Rest para objeto Paciente
+Python 3.6.3
+* django 2.0
+* rest_framework
+
+**Videos:**
+* App: https://drive.google.com/file/d/1D_38bTAC51Onjw2ivFh1SOmu1XNOyU-7/view?usp=sharing
